@@ -1,0 +1,3 @@
+# Pemulihan sebelum login menggunakan kode berentropi tinggi; issue memeriksa JWT sendiri.
+[functions.pemulihan-password]
+verify_jwt = false
